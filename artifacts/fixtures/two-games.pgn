@@ -1,0 +1,15 @@
+[Event "Club night"]
+[White "Ann"]
+[Black "Bo"]
+[Result "0-1"]
+
+1. f3 e5 2. g4 Qh4# 0-1
+
+[Event "Endgame study"]
+[White "Cy"]
+[Black "Di"]
+[SetUp "1"]
+[FEN "8/4P1k1/8/8/8/8/6p1/4K3 w - - 0 50"]
+[Result "*"]
+
+50. Kf2 Kf7 *
